@@ -1,4 +1,4 @@
-# Analyse
+# Analyse Astro & Sanity
 ## User eXperience
 * Laad snelheden; Astro is momenteel één van de snelste frameworks die er is. Het focust op het optimaliseren van de snelheid en efficiëntie van gegevensverwerking. Dit is goed voor de ervaring van een gebruiker, omdat alles bijna als "instant" aanvoelt.
 
