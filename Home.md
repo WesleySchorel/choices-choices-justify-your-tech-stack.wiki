@@ -1,4 +1,6 @@
 # Analyse Astro & Sanity
+Ik heb gekozen voor Astro en Sanity. Over Astro heb ik veel goede verhalen gehoord online. Astro is een framework dat erg lijkt op Sveltekit en ik wou dus de ervaring met de framework vergelijken met Sveltekit.
+
 ## User eXperience
 * Laad snelheden; Astro is momenteel één van de snelste frameworks die er is. Het focust op het optimaliseren van de snelheid en efficiëntie van gegevensverwerking. Dit is goed voor de ervaring van een gebruiker, omdat alles bijna als "instant" aanvoelt.
 
