@@ -17,3 +17,14 @@ Lees hier meer over de cms'em doe Astro aanbied: https://docs.astro.build/en/gui
 
 
 * Live editing/realtime editen; Sanity maakt het mogelijk om in real-time samen te werken. Dat betekent dat meerdere mensen op hetzelfde moment aan dezelfde tekst kunnen werken. Hierdoor kunnen teamleden die verantwoordelijk zijn voor het maken en aanpassen van inhoud beter samenwerken.
+
+## Bronnen
+* https://jamstack.org/
+* https://jamstack.org/generators/
+* https://jamstack.org/headless-cms/
+* https://astro.build/
+* https://docs.astro.build/en/guides/cms/
+* https://docs.astro.build/en/guides/cms/sanity/
+* https://www.sanity.io/guides/sanity-astro-blog
+* https://www.youtube.com/watch?v=-jAWLTfsSQw
+* https://www.youtube.com/watch?v=6aQ-vD2vRyY&t
